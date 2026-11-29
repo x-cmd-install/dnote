@@ -2,7 +2,7 @@
 
 [中文版本](./README.cn.md)
 
-A simple command line notebook
+A shared memory for you and your agents
 
 [![x-cmd/install — dnote Code Quality Monitoring Repo Card](https://x-cmd.com/repo-card/dnote.svg)](https://x-cmd.com/install/dnote)
 
@@ -14,15 +14,15 @@ x install dnote
 
 ## Code insight
 
-Total: **33,814** lines of code across **252** files in the top 5 languages.
+Total: **38,277** lines of code across **282** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 26,924 | 4,977 | 5,946 | 184 |
-| Sass | 4,013 | 464 | 617 | 22 |
-| Json | 1,027 | 0 | 1 | 13 |
-| Gohtml | 625 | 2 | 79 | 17 |
-| Sh | 545 | 100 | 140 | 16 |
+| Go | 33,309 | 5,819 | 7,096 | 220 |
+| Sass | 1,252 | 132 | 256 | 9 |
+| Json | 1,101 | 0 | 1 | 15 |
+| Gohtml | 1,062 | 2 | 92 | 21 |
+| Sh | 560 | 103 | 144 | 17 |
 
 ## OpenSSF Scorecard
 
@@ -42,51 +42,51 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `cli-v0.17.0` (2026-10-17)
-- **Last commit**: 2026-10-17
+- **Latest**: `cli-v0.18.1` (2026-11-29)
+- **Last commit**: 2026-11-29
 - **Assets in release**: 8
 
 ## Popularity
 
-- **Stars**: 3,099 · **Forks**: 124 · **Open issues**: 240 · **Contributors**: 23
+- **Stars**: 3,100 · **Forks**: 125 · **Open issues**: 240 · **Contributors**: 26
 
 ## Totals (cumulative)
 
-- **Releases**: 84 · **Merged PRs**: 340 · **Open PRs**: 4 · **Closed issues**: 203 · **Open issues**: 37 · **Commits**: 382
+- **Releases**: 90 · **Merged PRs**: 377 · **Open PRs**: 3 · **Closed issues**: 212 · **Open issues**: 28 · **Commits**: 419
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 0 | 0 | 1 | 0 | 2 | 0 |
-| last60d | 2026-09-29 | 1 | 3 | 1 | 0 | 2 | 3 |
-| 90d | 2026-08-30 | 1 | 3 | 1 | 0 | 2 | 3 |
-| last180d | 2026-06-01 | 1 | 5 | 1 | 0 | 2 | 5 |
-| 360d | 2025-12-03 | 1 | 7 | 1 | 0 | 2 | 8 |
-| last720d | 2024-12-08 | 11 | 45 | 1 | 2 | 4 | 46 |
+| 30d | 2026-10-30 | 6 | 37 | 0 | 2 | 0 | 37 |
+| last60d | 2026-09-30 | 7 | 40 | 0 | 2 | 0 | 40 |
+| 90d | 2026-08-31 | 7 | 40 | 0 | 2 | 0 | 40 |
+| last180d | 2026-06-02 | 7 | 42 | 0 | 2 | 0 | 42 |
+| 360d | 2025-12-04 | 7 | 44 | 0 | 2 | 0 | 45 |
+| last720d | 2024-12-09 | 17 | 82 | 0 | 6 | 0 | 83 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [dnote_0.17.0_checksums.txt](https://github.com/dnote/dnote/releases/download/cli-v0.17.0/dnote_0.17.0_checksums.txt) | 690 B | `other` |
-| [dnote_0.17.0_darwin_amd64.tar.gz](https://github.com/dnote/dnote/releases/download/cli-v0.17.0/dnote_0.17.0_darwin_amd64.tar.gz) | 9.3 MiB | `native/darwin/x64` |
-| [dnote_0.17.0_darwin_arm64.tar.gz](https://github.com/dnote/dnote/releases/download/cli-v0.17.0/dnote_0.17.0_darwin_arm64.tar.gz) | 8.6 MiB | `native/darwin/arm64` |
-| [dnote_0.17.0_freebsd_amd64.tar.gz](https://github.com/dnote/dnote/releases/download/cli-v0.17.0/dnote_0.17.0_freebsd_amd64.tar.gz) | 8.7 MiB | `native/linux/x64` |
-| [dnote_0.17.0_linux_amd64.tar.gz](https://github.com/dnote/dnote/releases/download/cli-v0.17.0/dnote_0.17.0_linux_amd64.tar.gz) | 8.8 MiB | `native/linux/x64` |
-| [dnote_0.17.0_linux_arm.tar.gz](https://github.com/dnote/dnote/releases/download/cli-v0.17.0/dnote_0.17.0_linux_arm.tar.gz) | 6.2 MiB | `native/linux/arm` |
-| [dnote_0.17.0_linux_arm64.tar.gz](https://github.com/dnote/dnote/releases/download/cli-v0.17.0/dnote_0.17.0_linux_arm64.tar.gz) | 8.3 MiB | `native/linux/arm64` |
-| [dnote_0.17.0_windows_amd64.tar.gz](https://github.com/dnote/dnote/releases/download/cli-v0.17.0/dnote_0.17.0_windows_amd64.tar.gz) | 6.7 MiB | `native/win/x64` |
+| [dnote_0.18.1_checksums.txt](https://github.com/dnote/dnote/releases/download/cli-v0.18.1/dnote_0.18.1_checksums.txt) | 690 B | `other` |
+| [dnote_0.18.1_darwin_amd64.tar.gz](https://github.com/dnote/dnote/releases/download/cli-v0.18.1/dnote_0.18.1_darwin_amd64.tar.gz) | 9.7 MiB | `native/darwin/x64` |
+| [dnote_0.18.1_darwin_arm64.tar.gz](https://github.com/dnote/dnote/releases/download/cli-v0.18.1/dnote_0.18.1_darwin_arm64.tar.gz) | 8.9 MiB | `native/darwin/arm64` |
+| [dnote_0.18.1_freebsd_amd64.tar.gz](https://github.com/dnote/dnote/releases/download/cli-v0.18.1/dnote_0.18.1_freebsd_amd64.tar.gz) | 9.1 MiB | `native/linux/x64` |
+| [dnote_0.18.1_linux_amd64.tar.gz](https://github.com/dnote/dnote/releases/download/cli-v0.18.1/dnote_0.18.1_linux_amd64.tar.gz) | 9.2 MiB | `native/linux/x64` |
+| [dnote_0.18.1_linux_arm.tar.gz](https://github.com/dnote/dnote/releases/download/cli-v0.18.1/dnote_0.18.1_linux_arm.tar.gz) | 6.5 MiB | `native/linux/arm` |
+| [dnote_0.18.1_linux_arm64.tar.gz](https://github.com/dnote/dnote/releases/download/cli-v0.18.1/dnote_0.18.1_linux_arm64.tar.gz) | 8.7 MiB | `native/linux/arm64` |
+| [dnote_0.18.1_windows_amd64.tar.gz](https://github.com/dnote/dnote/releases/download/cli-v0.18.1/dnote_0.18.1_windows_amd64.tar.gz) | 7.0 MiB | `native/win/x64` |
 
 ## Distribution status
 
-Reported by **11** distros on [repology.org](https://repology.org/project/dnote). **7** are ✅ on the latest upstream release, **3** are ⚠️ on an older version.
+Reported by **11** distros on [repology.org](https://repology.org/project/dnote). **2** are ✅ on the latest upstream release, **8** are ⚠️ on an older version.
 
 | Distro | Version | Status |
 |--------|---------|--------|
-| Homebrew | `0.17.0` | ✅ latest |
-| Nix unstable | `0.17.0` | ✅ latest |
-| Alpine edge | `0.17.0` | ✅ latest |
+| Homebrew | `0.18.0` | ✅ latest |
+| Nix unstable | `0.17.0` | ⚠️ outdated |
+| Alpine edge | `0.17.0` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -97,4 +97,4 @@ Install metadata for dnote lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T08:35:19Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T07:54:57Z._
