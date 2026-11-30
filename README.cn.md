@@ -14,25 +14,25 @@ x install dnote
 
 ## 代码洞察
 
-合计: **38,277** 行代码（覆盖前 5 种语言、共 **282** 个文件）。
+合计: **38,785** 行代码（覆盖前 5 种语言、共 **292** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 33,309 | 5,819 | 7,096 | 220 |
-| Sass | 1,252 | 132 | 256 | 9 |
+| Go | 34,126 | 6,001 | 7,293 | 231 |
 | Json | 1,101 | 0 | 1 | 15 |
-| Gohtml | 1,062 | 2 | 92 | 21 |
+| Gohtml | 1,022 | 2 | 90 | 20 |
+| Sass | 974 | 131 | 200 | 9 |
 | Sh | 560 | 103 | 144 | 17 |
 
 ## OpenSSF Scorecard 评分
 
-总评分: **3.1 / 10**
+总评分: **4.2 / 10**
 
 评分最低的几项:
 
-- **Maintained** (3/10) — 4 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 3
-- **Code-Review** (0/10) — Found 2/24 approved changesets -- score normalized to 0
+- **Code-Review** (1/10) — Found 4/30 approved changesets -- score normalized to 1
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 
 ## 源代码
 
@@ -42,51 +42,41 @@ x install dnote
 
 ## 发布
 
-- **最新版本**: `cli-v0.18.1` (2026-11-29)
-- **最近提交**: 2026-11-29
+- **最新版本**: `server-v3.4.0` (2026-11-29)
+- **最近提交**: 2026-11-30
 - **Release 含资产**: 8 个
 
 ## 流行度
 
-- **Star**: 3,100 · **Fork**: 125 · **开放 issue**: 240 · **贡献者**: 26
+- **Star**: 3,103 · **Fork**: 126 · **开放 issue**: 240 · **贡献者**: 26
 
 ## 累计统计
 
-- **发布数**: 90 · **已合并 PR**: 377 · **开放 PR**: 3 · **已关闭 issue**: 212 · **开放 issue**: 28 · **提交数**: 419
+- **发布数**: 92 · **已合并 PR**: 387 · **开放 PR**: 3 · **已关闭 issue**: 212 · **开放 issue**: 28 · **提交数**: 429
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 6 | 37 | 0 | 2 | 0 | 37 |
-| last60d | 2026-09-30 | 7 | 40 | 0 | 2 | 0 | 40 |
-| 90d | 2026-08-31 | 7 | 40 | 0 | 2 | 0 | 40 |
-| last180d | 2026-06-02 | 7 | 42 | 0 | 2 | 0 | 42 |
-| 360d | 2025-12-04 | 7 | 44 | 0 | 2 | 0 | 45 |
-| last720d | 2024-12-09 | 17 | 82 | 0 | 6 | 0 | 83 |
+| 30d | 2026-10-31 | 8 | 47 | 0 | 2 | 0 | 47 |
+| last60d | 2026-10-01 | 9 | 50 | 0 | 2 | 0 | 50 |
+| 90d | 2026-09-01 | 9 | 50 | 0 | 2 | 0 | 50 |
+| last180d | 2026-06-03 | 9 | 52 | 0 | 2 | 0 | 52 |
+| 360d | 2025-12-05 | 9 | 54 | 0 | 2 | 0 | 55 |
+| last720d | 2024-12-10 | 19 | 92 | 0 | 6 | 0 | 93 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [dnote_0.18.1_checksums.txt](https://github.com/dnote/dnote/releases/download/cli-v0.18.1/dnote_0.18.1_checksums.txt) | 690 B | `other` |
-| [dnote_0.18.1_darwin_amd64.tar.gz](https://github.com/dnote/dnote/releases/download/cli-v0.18.1/dnote_0.18.1_darwin_amd64.tar.gz) | 9.7 MiB | `native/darwin/x64` |
-| [dnote_0.18.1_darwin_arm64.tar.gz](https://github.com/dnote/dnote/releases/download/cli-v0.18.1/dnote_0.18.1_darwin_arm64.tar.gz) | 8.9 MiB | `native/darwin/arm64` |
-| [dnote_0.18.1_freebsd_amd64.tar.gz](https://github.com/dnote/dnote/releases/download/cli-v0.18.1/dnote_0.18.1_freebsd_amd64.tar.gz) | 9.1 MiB | `native/linux/x64` |
-| [dnote_0.18.1_linux_amd64.tar.gz](https://github.com/dnote/dnote/releases/download/cli-v0.18.1/dnote_0.18.1_linux_amd64.tar.gz) | 9.2 MiB | `native/linux/x64` |
-| [dnote_0.18.1_linux_arm.tar.gz](https://github.com/dnote/dnote/releases/download/cli-v0.18.1/dnote_0.18.1_linux_arm.tar.gz) | 6.5 MiB | `native/linux/arm` |
-| [dnote_0.18.1_linux_arm64.tar.gz](https://github.com/dnote/dnote/releases/download/cli-v0.18.1/dnote_0.18.1_linux_arm64.tar.gz) | 8.7 MiB | `native/linux/arm64` |
-| [dnote_0.18.1_windows_amd64.tar.gz](https://github.com/dnote/dnote/releases/download/cli-v0.18.1/dnote_0.18.1_windows_amd64.tar.gz) | 7.0 MiB | `native/win/x64` |
-
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/dnote) 上共有 **11** 个发行版报告此项目。**2** 个 ✅ 已是最新上游版本，**8** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Homebrew | `0.18.0` | ✅ latest |
-| Nix unstable | `0.17.0` | ⚠️ outdated |
-| Alpine edge | `0.17.0` | ⚠️ outdated |
+| [dnote_0.19.0_checksums.txt](https://github.com/dnote/dnote/releases/download/cli-v0.19.0/dnote_0.19.0_checksums.txt) | 690 B | `other` |
+| [dnote_0.19.0_darwin_amd64.tar.gz](https://github.com/dnote/dnote/releases/download/cli-v0.19.0/dnote_0.19.0_darwin_amd64.tar.gz) | 13.7 MiB | `native/darwin/x64` |
+| [dnote_0.19.0_darwin_arm64.tar.gz](https://github.com/dnote/dnote/releases/download/cli-v0.19.0/dnote_0.19.0_darwin_arm64.tar.gz) | 12.6 MiB | `native/darwin/arm64` |
+| [dnote_0.19.0_freebsd_amd64.tar.gz](https://github.com/dnote/dnote/releases/download/cli-v0.19.0/dnote_0.19.0_freebsd_amd64.tar.gz) | 12.5 MiB | `native/linux/x64` |
+| [dnote_0.19.0_linux_amd64.tar.gz](https://github.com/dnote/dnote/releases/download/cli-v0.19.0/dnote_0.19.0_linux_amd64.tar.gz) | 12.7 MiB | `native/linux/x64` |
+| [dnote_0.19.0_linux_arm.tar.gz](https://github.com/dnote/dnote/releases/download/cli-v0.19.0/dnote_0.19.0_linux_arm.tar.gz) | 9.6 MiB | `native/linux/arm` |
+| [dnote_0.19.0_linux_arm64.tar.gz](https://github.com/dnote/dnote/releases/download/cli-v0.19.0/dnote_0.19.0_linux_arm64.tar.gz) | 11.7 MiB | `native/linux/arm64` |
+| [dnote_0.19.0_windows_amd64.tar.gz](https://github.com/dnote/dnote/releases/download/cli-v0.19.0/dnote_0.19.0_windows_amd64.tar.gz) | 10.4 MiB | `native/win/x64` |
 
 ## 改进这些数据
 
@@ -97,4 +87,4 @@ dnote 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261129.yml` · 2026-11-29T07:54:59Z._
+_数据快照: `data/card/261130.yml` · 2026-11-30T09:45:13Z._
