@@ -58,12 +58,12 @@ x install dnote
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 8 | 47 | 3 | 2 | 1 | 47 |
-| last60d | 2026-10-07 | 9 | 50 | 3 | 2 | 1 | 50 |
-| 90d | 2026-09-07 | 9 | 50 | 3 | 2 | 1 | 50 |
-| last180d | 2026-06-09 | 9 | 52 | 3 | 2 | 1 | 52 |
-| 360d | 2025-12-11 | 9 | 54 | 3 | 2 | 1 | 55 |
-| last720d | 2024-12-16 | 19 | 92 | 3 | 6 | 1 | 93 |
+| 30d | 2026-11-07 | 8 | 47 | 3 | 2 | 1 | 47 |
+| last60d | 2026-10-08 | 9 | 50 | 3 | 2 | 1 | 50 |
+| 90d | 2026-09-08 | 9 | 50 | 3 | 2 | 1 | 50 |
+| last180d | 2026-06-10 | 9 | 52 | 3 | 2 | 1 | 52 |
+| 360d | 2025-12-12 | 9 | 54 | 3 | 2 | 1 | 54 |
+| last720d | 2024-12-17 | 19 | 92 | 3 | 6 | 1 | 93 |
 
 ## Release 资产
 
@@ -78,6 +78,16 @@ x install dnote
 | [dnote_0.19.0_linux_arm64.tar.gz](https://github.com/dnote/dnote/releases/download/cli-v0.19.0/dnote_0.19.0_linux_arm64.tar.gz) | 11.7 MiB | `native/linux/arm64` |
 | [dnote_0.19.0_windows_amd64.tar.gz](https://github.com/dnote/dnote/releases/download/cli-v0.19.0/dnote_0.19.0_windows_amd64.tar.gz) | 10.4 MiB | `native/win/x64` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/dnote) 上共有 **12** 个发行版报告此项目。**6** 个 ✅ 已是最新上游版本，**5** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Homebrew | `0.20.0` | ✅ latest |
+| Nix unstable | `0.17.0` | ⚠️ outdated |
+| Alpine edge | `0.20.0` | ✅ latest |
+
 ## 改进这些数据
 
 dnote 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `dnote` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -87,4 +97,4 @@ dnote 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261206.yml` · 2026-12-06T07:58:46Z._
+_数据快照: `data/card/261207.yml` · 2026-12-07T08:36:34Z._
