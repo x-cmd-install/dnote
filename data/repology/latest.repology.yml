@@ -1,59 +1,7 @@
-- repo: alpine_edge
-  subrepo: testing
-  srcname: dnote
-  binname: dnote
-  visiblename: dnote
-  version: 0.17.0
-  origversion: 0.17.0-r0
-  status: outdated
-  summary: A simple command line notebook for programmers (cli)
-  maintainers:
-    - qaq@qaq.land
-  licenses:
-    - Apache-2.0
-- repo: alpine_edge
-  subrepo: testing
-  srcname: dnote
-  binname: dnote-bash-completion
-  visiblename: dnote-bash-completion
-  version: 0.17.0
-  origversion: 0.17.0-r0
-  status: outdated
-  summary: Bash completions for dnote
-  maintainers:
-    - qaq@qaq.land
-  licenses:
-    - Apache-2.0
-- repo: alpine_edge
-  subrepo: testing
-  srcname: dnote
-  binname: dnote-doc
-  visiblename: dnote-doc
-  version: 0.17.0
-  origversion: 0.17.0-r0
-  status: outdated
-  summary: A simple command line notebook for programmers (cli) (documentation)
-  maintainers:
-    - qaq@qaq.land
-  licenses:
-    - Apache-2.0
-- repo: alpine_edge
-  subrepo: testing
-  srcname: dnote
-  binname: dnote-zsh-completion
-  visiblename: dnote-zsh-completion
-  version: 0.17.0
-  origversion: 0.17.0-r0
-  status: outdated
-  summary: Zsh completions for dnote
-  maintainers:
-    - qaq@qaq.land
-  licenses:
-    - Apache-2.0
 - repo: homebrew
   srcname: dnote
   visiblename: dnote
-  version: 0.18.0
+  version: 0.20.0
   origversion: null
   status: newest
   summary: Simple command-line notebook
@@ -76,6 +24,58 @@
   licenses:
     - GPL-3.0-only
     - AGPL-3.0-only
+- repo: alpine_edge
+  subrepo: testing
+  srcname: dnote
+  binname: dnote
+  visiblename: dnote
+  version: 0.20.0
+  origversion: 0.20.0-r0
+  status: newest
+  summary: A simple command line notebook for programmers (cli)
+  maintainers:
+    - qaq@qaq.land
+  licenses:
+    - Apache-2.0
+- repo: alpine_edge
+  subrepo: testing
+  srcname: dnote
+  binname: dnote-bash-completion
+  visiblename: dnote-bash-completion
+  version: 0.20.0
+  origversion: 0.20.0-r0
+  status: newest
+  summary: Bash completions for dnote
+  maintainers:
+    - qaq@qaq.land
+  licenses:
+    - Apache-2.0
+- repo: alpine_edge
+  subrepo: testing
+  srcname: dnote
+  binname: dnote-doc
+  visiblename: dnote-doc
+  version: 0.20.0
+  origversion: 0.20.0-r0
+  status: newest
+  summary: A simple command line notebook for programmers (cli) (documentation)
+  maintainers:
+    - qaq@qaq.land
+  licenses:
+    - Apache-2.0
+- repo: alpine_edge
+  subrepo: testing
+  srcname: dnote
+  binname: dnote-zsh-completion
+  visiblename: dnote-zsh-completion
+  version: 0.20.0
+  origversion: 0.20.0-r0
+  status: newest
+  summary: Zsh completions for dnote
+  maintainers:
+    - qaq@qaq.land
+  licenses:
+    - Apache-2.0
 - repo: nix_stable_25_11
   srcname: dnote
   visiblename: dnote
@@ -100,6 +100,17 @@
   licenses:
     - GPL-3.0-only
     - AGPL-3.0-only
+- repo: nix_stable_26_11
+  srcname: dnote
+  visiblename: dnote
+  version: 0.17.0
+  origversion: null
+  status: outdated
+  summary: Simple command line notebook for programmers
+  maintainers:
+    - 3264117476@qq.com
+  licenses:
+    - Apache-2.0
 - repo: nix_unstable
   srcname: dnote
   visiblename: dnote
@@ -115,8 +126,8 @@
   srcname: dnote
   binname: dnote
   visiblename: dnote
-  version: 0.18.0
-  origversion: 1:0.18.0
+  version: 0.20.0
+  origversion: 1:0.20.0
   status: newest
   summary: A simple command line notebook for programmers
   maintainers:
