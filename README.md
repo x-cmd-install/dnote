@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 3,105 · **Forks**: 126 · **Open issues**: 241 · **Contributors**: 26
+- **Stars**: 3,107 · **Forks**: 127 · **Open issues**: 241 · **Contributors**: 26
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 8 | 47 | 3 | 2 | 1 | 47 |
-| last60d | 2026-10-10 | 9 | 48 | 3 | 2 | 1 | 50 |
-| 90d | 2026-09-10 | 9 | 50 | 3 | 2 | 1 | 50 |
-| last180d | 2026-06-12 | 9 | 52 | 3 | 2 | 1 | 52 |
-| 360d | 2025-12-14 | 9 | 54 | 3 | 2 | 1 | 54 |
-| last720d | 2024-12-19 | 19 | 92 | 3 | 6 | 1 | 93 |
+| 30d | 2026-11-10 | 8 | 47 | 3 | 2 | 1 | 47 |
+| last60d | 2026-10-11 | 9 | 48 | 3 | 2 | 1 | 50 |
+| 90d | 2026-09-11 | 9 | 50 | 3 | 2 | 1 | 50 |
+| last180d | 2026-06-13 | 9 | 52 | 3 | 2 | 1 | 52 |
+| 360d | 2025-12-15 | 9 | 54 | 3 | 2 | 1 | 54 |
+| last720d | 2024-12-20 | 19 | 92 | 3 | 6 | 1 | 93 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for dnote lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T11:51:44Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T16:02:28Z._
