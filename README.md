@@ -32,7 +32,7 @@ Lowest-scoring checks:
 
 - **Code-Review** (1/10) — Found 4/30 approved changesets -- score normalized to 1
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
-- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
+- **Security-Policy** (0/10) — security policy file not detected
 
 ## Source
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 8 | 47 | 3 | 2 | 1 | 47 |
-| last60d | 2026-10-14 | 9 | 47 | 3 | 2 | 1 | 47 |
-| 90d | 2026-09-14 | 9 | 50 | 3 | 2 | 1 | 50 |
-| last180d | 2026-06-16 | 9 | 52 | 3 | 2 | 1 | 52 |
-| 360d | 2025-12-18 | 9 | 54 | 3 | 2 | 1 | 54 |
-| last720d | 2024-12-23 | 19 | 92 | 3 | 6 | 1 | 93 |
+| 30d | 2026-11-14 | 8 | 47 | 3 | 2 | 1 | 47 |
+| last60d | 2026-10-15 | 9 | 47 | 3 | 2 | 1 | 47 |
+| 90d | 2026-09-15 | 9 | 50 | 3 | 2 | 1 | 50 |
+| last180d | 2026-06-17 | 9 | 52 | 3 | 2 | 1 | 52 |
+| 360d | 2025-12-19 | 9 | 54 | 3 | 2 | 1 | 54 |
+| last720d | 2024-12-24 | 19 | 92 | 3 | 6 | 1 | 93 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for dnote lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T13:49:02Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T15:10:58Z._

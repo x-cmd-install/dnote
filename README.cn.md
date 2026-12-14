@@ -32,7 +32,7 @@ x install dnote
 
 - **Code-Review** (1/10) — Found 4/30 approved changesets -- score normalized to 1
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
-- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
+- **Security-Policy** (0/10) — security policy file not detected
 
 ## 源代码
 
@@ -58,12 +58,12 @@ x install dnote
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 8 | 47 | 3 | 2 | 1 | 47 |
-| last60d | 2026-10-14 | 9 | 47 | 3 | 2 | 1 | 47 |
-| 90d | 2026-09-14 | 9 | 50 | 3 | 2 | 1 | 50 |
-| last180d | 2026-06-16 | 9 | 52 | 3 | 2 | 1 | 52 |
-| 360d | 2025-12-18 | 9 | 54 | 3 | 2 | 1 | 54 |
-| last720d | 2024-12-23 | 19 | 92 | 3 | 6 | 1 | 93 |
+| 30d | 2026-11-14 | 8 | 47 | 3 | 2 | 1 | 47 |
+| last60d | 2026-10-15 | 9 | 47 | 3 | 2 | 1 | 47 |
+| 90d | 2026-09-15 | 9 | 50 | 3 | 2 | 1 | 50 |
+| last180d | 2026-06-17 | 9 | 52 | 3 | 2 | 1 | 52 |
+| 360d | 2025-12-19 | 9 | 54 | 3 | 2 | 1 | 54 |
+| last720d | 2024-12-24 | 19 | 92 | 3 | 6 | 1 | 93 |
 
 ## Release 资产
 
@@ -87,4 +87,4 @@ dnote 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261213.yml` · 2026-12-13T13:49:03Z._
+_数据快照: `data/card/261214.yml` · 2026-12-14T15:11:00Z._
