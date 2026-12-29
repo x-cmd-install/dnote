@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 3,113 · **Forks**: 125 · **Open issues**: 241 · **Contributors**: 26
+- **Stars**: 3,113 · **Forks**: 126 · **Open issues**: 241 · **Contributors**: 26
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 8 | 25 | 3 | 0 | 1 | 0 |
-| last60d | 2026-10-29 | 8 | 47 | 3 | 2 | 1 | 47 |
-| 90d | 2026-09-29 | 9 | 50 | 3 | 2 | 1 | 50 |
-| last180d | 2026-07-01 | 9 | 52 | 3 | 2 | 1 | 52 |
-| 360d | 2026-01-02 | 9 | 54 | 3 | 2 | 1 | 54 |
-| last720d | 2025-01-07 | 19 | 92 | 3 | 6 | 1 | 93 |
+| 30d | 2026-11-29 | 6 | 0 | 3 | 0 | 1 | 0 |
+| last60d | 2026-10-30 | 8 | 47 | 3 | 2 | 1 | 47 |
+| 90d | 2026-09-30 | 9 | 50 | 3 | 2 | 1 | 50 |
+| last180d | 2026-07-02 | 9 | 52 | 3 | 2 | 1 | 52 |
+| 360d | 2026-01-03 | 9 | 54 | 3 | 2 | 1 | 54 |
+| last720d | 2025-01-08 | 19 | 92 | 3 | 6 | 1 | 93 |
 
 ## Release assets
 
@@ -78,6 +78,16 @@ Lowest-scoring checks:
 | [dnote_0.19.0_linux_arm64.tar.gz](https://github.com/dnote/dnote/releases/download/cli-v0.19.0/dnote_0.19.0_linux_arm64.tar.gz) | 11.7 MiB | `native/linux/arm64` |
 | [dnote_0.19.0_windows_amd64.tar.gz](https://github.com/dnote/dnote/releases/download/cli-v0.19.0/dnote_0.19.0_windows_amd64.tar.gz) | 10.4 MiB | `native/win/x64` |
 
+## Distribution status
+
+Reported by **12** distros on [repology.org](https://repology.org/project/dnote). **6** are ✅ on the latest upstream release, **5** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `0.20.0` | ✅ latest |
+| Nix unstable | `0.17.0` | ⚠️ outdated |
+| Alpine edge | `0.20.0` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for dnote lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `dnote` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -87,4 +97,4 @@ Install metadata for dnote lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T06:57:51Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T07:24:57Z._
